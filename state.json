@@ -1,75 +1,75 @@
 {
-  "failures": 0,
+  "failures": 1,
   "health_delivered": {},
   "items": {
     "R003|MK1G4LL/A": {
       "delivered": {},
-      "misses": 2
+      "misses": 0
     },
     "R003|MK1H4LL/A": {
       "delivered": {
         "ntfy": "d98b6a172b9baee5465971dff6b85e9ab86b91cb410f3bed56c8f4aac27fb148"
       },
-      "misses": 1
+      "misses": 0
     },
     "R072|MK1G4LL/A": {
       "delivered": {},
-      "misses": 2
+      "misses": 0
     },
     "R072|MK1H4LL/A": {
       "delivered": {},
-      "misses": 2
+      "misses": 0
     },
     "R077|MK1G4LL/A": {
       "delivered": {},
-      "misses": 2
+      "misses": 0
     },
     "R077|MK1H4LL/A": {
       "delivered": {},
-      "misses": 2
+      "misses": 0
     },
     "R090|MK1G4LL/A": {
       "delivered": {},
-      "misses": 2
+      "misses": 0
     },
     "R090|MK1H4LL/A": {
       "delivered": {},
-      "misses": 2
+      "misses": 0
     },
     "R100|MK1G4LL/A": {
       "delivered": {},
-      "misses": 2
+      "misses": 0
     },
     "R100|MK1H4LL/A": {
       "delivered": {},
-      "misses": 2
+      "misses": 0
     },
     "R106|MK1G4LL/A": {
       "delivered": {},
-      "misses": 2
+      "misses": 0
     },
     "R106|MK1H4LL/A": {
       "delivered": {},
-      "misses": 2
+      "misses": 0
     },
     "R134|MK1G4LL/A": {
       "delivered": {},
-      "misses": 2
+      "misses": 0
     },
     "R134|MK1H4LL/A": {
       "delivered": {},
-      "misses": 2
+      "misses": 0
     },
     "R339|MK1G4LL/A": {
       "delivered": {},
-      "misses": 2
+      "misses": 0
     },
     "R339|MK1H4LL/A": {
       "delivered": {},
-      "misses": 2
+      "misses": 0
     }
   },
   "last_success": "2026-11-29T01:36:59.057567+00:00",
-  "next_check": 0,
+  "next_check": 1795948084.662662,
   "schema": 1
 }
